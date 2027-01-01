@@ -1,0 +1,6 @@
+{
+  "name": "MindBridge",
+  "description": "A calm student mental well-being and private communication platform connecting students with teachers, counsellors, and safeguarding officers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

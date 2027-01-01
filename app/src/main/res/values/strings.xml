@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">MindBridge</string>
+    <string name="app_tagline">A calm, safe place to share what is on your mind.</string>
+    <string name="demo_mode_notice">Demo mode · Uses fictional school accounts and local sample data</string>
+    <string name="cd_welcome_hero">Calm bridge illustration over peaceful blue water</string>
+    <string name="cd_safe_space_banner">Two friendly speech bubbles connected by a dotted arc</string>
+    <string name="cd_mindbridge_logo">MindBridge logo</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_switch_role">Switch demo role</string>
+    <string name="cd_record_voice">Record a voice note</string>
+    <string name="cd_stop_recording">Stop recording</string>
+    <string name="cd_play_voice">Play voice note</string>
+    <string name="cd_pause_voice">Pause voice note</string>
+    <string name="cd_delete_voice">Delete unsent voice note</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_attach_voice">Add a voice note</string>
+    <string name="cd_mark_all_read">Mark all notifications as read</string>
+</resources>
